@@ -14,13 +14,16 @@ android {
         applicationId = "com.mockingbird.thirdhue"
         minSdk = 26
         targetSdk = 37
-        versionCode = 1
-        versionName = "0.1"
+        // Every pull request raises both versions and sets the date. Settings shows them.
+        versionCode = 2
+        versionName = "1.1.0"
+        buildConfigField("String", "BUILD_DATE", "\"December 29, 2026\"")
     }
 
     buildTypes {
         release {
-            // Only ever sideloaded, so the debug key is good enough to sign it.
+            // Only ever sideloaded, so the debug key is good enough to sign it. Everyone's is different, and
+            // published releases must always use the same one (see tools/release.sh).
             signingConfig = signingConfigs.getByName("debug")
             proguardFiles("proguard-rules.pro")
             optimization {
@@ -34,10 +37,13 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
     }
     packaging {
         resources.excludes += setOf("META-INF/DEPENDENCIES", "META-INF/LICENSE*", "META-INF/NOTICE*", "META-INF/*.md")
     }
+    // Anyone who gets the app file also gets the notices for the libraries inside it.
+    sourceSets.getByName("main").assets.srcDir("../licenses")
     testOptions.unitTests.all { it.testLogging.showStandardStreams = true }
 }
 

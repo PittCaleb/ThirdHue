@@ -166,6 +166,13 @@ private fun Settings(table: Table) {
             Btn("Back to the game", main = ending != null) { table.showSettings(false) }
             Btn("Get a key") { runCatching { links.openUri("https://platform.claude.com/settings/keys") } }
         }
+        Spacer(Modifier.weight(1f))
+        Label("Version ${BuildConfig.VERSION_NAME}, ${BuildConfig.BUILD_DATE}", 18.sp)
+        Label("Made by Caleb Cohen. Free and open source, under the MIT License.", 18.sp, Quiet)
+        Line {
+            Btn("github.com/PittCaleb/ThirdHue") { runCatching { links.openUri("https://github.com/PittCaleb/ThirdHue") } }
+            Label("An unofficial fan project, not connected to the makers of Hues and Cues.", 16.sp, Quiet)
+        }
     }
 }
 

@@ -1,0 +1,214 @@
+Third Hue's app file includes these open source libraries.
+
+Under the Apache License 2.0 (see Apache-2.0.txt):
+
+  AndroidX libraries, including Jetpack Compose (Copyright The Android Open Source Project)
+  com.anthropic:anthropic-java-client-okhttp:3.27.0
+  com.anthropic:anthropic-java-core:3.27.0
+  com.anthropic:anthropic-java:3.27.0
+  com.fasterxml.jackson.core:jackson-annotations:2.18.13
+  com.fasterxml.jackson.core:jackson-core:2.18.13
+  com.fasterxml.jackson.core:jackson-databind:2.18.13
+  com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.18.13
+  com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.18.13
+  com.fasterxml.jackson.module:jackson-module-kotlin:2.18.13
+  com.fasterxml:classmate:1.7.0
+  com.github.victools:jsonschema-generator:4.38.0
+  com.github.victools:jsonschema-module-jackson:4.38.0
+  com.github.victools:jsonschema-module-swagger-2:4.38.0
+  com.google.errorprone:error_prone_annotations:2.50.0
+  com.google.guava:listenablefuture:1.0
+  com.squareup.okhttp3:okhttp:4.12.0
+  com.squareup.okio:okio-jvm:3.6.0
+  com.squareup.okio:okio:3.6.0
+  io.opentelemetry:opentelemetry-api:1.62.0
+  io.opentelemetry:opentelemetry-common:1.62.0
+  io.opentelemetry:opentelemetry-context:1.62.0
+  io.swagger.core.v3:swagger-annotations:2.2.50
+  org.jetbrains.kotlin:kotlin-reflect:1.9.0
+  org.jetbrains.kotlin:kotlin-stdlib-common:2.4.21
+  org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.10
+  org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.10
+  org.jetbrains.kotlin:kotlin-stdlib:2.4.21
+  org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0
+  org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.9.0
+  org.jetbrains.kotlinx:kotlinx-coroutines-core:1.9.0
+  org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.13.0
+  org.jetbrains.kotlinx:kotlinx-serialization-core:1.13.0
+  org.jetbrains.kotlinx:kotlinx-serialization-json-jvm:1.13.0
+  org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0
+  org.jetbrains:annotations:23.0.0
+  org.jspecify:jspecify:1.0.0
+  com.standardwebhooks:standardwebhooks:1.2.0
+
+Under the MIT License:
+
+  org.slf4j:slf4j-api:2.0.16
+
+Copyright (c) 2004-2022 QOS.ch Sarl (Switzerland)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The board's color values are adapted from github.com/Rietta5/HuesAndCues, under the Apache License 2.0.
+They were converted to hex codes.
+
+Notices that come with the libraries:
+
+--- jackson-annotations, jackson-databind
+
+# Jackson JSON processor
+
+Jackson is a high-performance, Free/Open Source JSON processing library.
+It was originally written by Tatu Saloranta (tatu.saloranta@iki.fi), and has
+been in development since 2007.
+It is currently developed by a community of developers.
+
+## Copyright
+
+Copyright 2007-, Tatu Saloranta (tatu.saloranta@iki.fi)
+
+## Licensing
+
+Jackson 2.x core and extension components are licensed under Apache License 2.0
+To find the details that apply to this artifact see the accompanying LICENSE file.
+
+## Credits
+
+A list of contributors may be found from CREDITS(-2.x) file, which is included
+in some artifacts (usually source distributions); but is always available
+from the source code management (SCM) system project uses.
+
+--- jackson-core
+
+# Jackson JSON processor
+
+Jackson is a high-performance, Free/Open Source JSON processing library.
+It was originally written by Tatu Saloranta (tatu.saloranta@iki.fi), and has
+been in development since 2007.
+It is currently developed by a community of developers.
+
+## Copyright
+
+Copyright 2007-, Tatu Saloranta (tatu.saloranta@iki.fi)
+
+## Licensing
+
+Jackson 2.x core and extension components are licensed under Apache License 2.0
+To find the details that apply to this artifact see the accompanying LICENSE file.
+
+## Credits
+
+A list of contributors may be found from CREDITS(-2.x) file, which is included
+in some artifacts (usually source distributions); but is always available
+from the source code management (SCM) system project uses.
+
+## FastDoubleParser
+
+jackson-core bundles a shaded copy of FastDoubleParser <https://github.com/wrandelshofer/FastDoubleParser>.
+That code is available under an MIT license <https://github.com/wrandelshofer/FastDoubleParser/blob/main/LICENSE>
+under the following copyright.
+
+Copyright © 2023 Werner Randelshofer, Switzerland. MIT License.
+
+See FastDoubleParser-LICENSE and also FastDoubleParser-ThirdParty-LICENSE for details of other source code
+included in FastDoubleParser and the licenses and copyrights that apply to that code.
+
+## Schubfach
+
+jackson-core bundles a copy of the Schubfach number writing code <https://github.com/c4f7fcce9cb06515/Schubfach>.
+That code is available under an MIT license <https://github.com/c4f7fcce9cb06515/Schubfach/blob/master/todec/LICENSE>
+under the following copyright.
+
+Copyright 2018-2020 Raffaello Giulietti
+
+See Schubfach-LICENSE.
+
+--- jackson-datatype-jdk8, jackson-datatype-jsr310
+
+# Jackson JSON processor
+
+Jackson is a high-performance, Free/Open Source JSON processing library.
+It was originally written by Tatu Saloranta (tatu.saloranta@iki.fi), and has
+been in development since 2007.
+It is currently developed by a community of developers.
+
+## Licensing
+
+Jackson components are licensed under Apache (Software) License, version 2.0,
+as per accompanying LICENSE file.
+
+## Credits
+
+A list of contributors may be found from CREDITS file, which is included
+in some artifacts (usually source distributions); but is always available
+from the source code management (SCM) system project uses.
+
+--- jackson-module-kotlin
+
+# Jackson JSON processor
+
+Jackson is a high-performance, Free/Open Source JSON processing library.
+It was originally written by Tatu Saloranta (tatu.saloranta@iki.fi), and has
+been in development since 2007.
+It is currently developed by a community of developers, as well as supported
+commercially by FasterXML.com.
+
+## Copyright
+
+Copyright 2007-, Tatu Saloranta (tatu.saloranta@iki.fi)
+
+## Licensing
+
+Jackson core and extension components may be licensed under different licenses.
+To find the details that apply to this artifact see the accompanying LICENSE file.
+For more information, including possible other licensing options, contact
+FasterXML.com (http://fasterxml.com).
+
+## Credits
+
+A list of contributors may be found from CREDITS file, which is included
+in some artifacts (usually source distributions); but is always available
+from the source code management (SCM) system project uses.
+
+--- classmate
+
+Java ClassMate library was originally written by Tatu Saloranta (tatu.saloranta@iki.fi)
+
+Other developers who have contributed code are:
+
+* Brian Langel
+
+## Copyright
+
+Copyright 2007-, Tatu Saloranta (tatu.saloranta@iki.fi)
+
+--- okhttp
+
+Note that publicsuffixes.gz is compiled from The Public Suffix List:
+https://publicsuffix.org/list/public_suffix_list.dat
+
+It is subject to the terms of the Mozilla Public License, v. 2.0:
+https://mozilla.org/MPL/2.0/
+
+--- swagger-annotations
+
+Swagger Core - swagger-annotations
+Copyright (c) 2015. SmartBear Software Inc.
+Swagger Core - swagger-annotations  is licensed under Apache 2.0 license.
+Copy of the Apache 2.0 license can be found in `LICENSE` file.
