@@ -1,0 +1,83 @@
+# One-word cues by board region: rows, columns, words. Written by hand (by Claude), so building
+# cues.tsv from this never calls the API. Run tools/make-cues.py after changing it.
+# Only use words most adults know, with one color that comes to mind: no paint names, minerals or garden flowers.
+AB 1-3 espresso chestnut walnut mahogany cocoa coffee chocolate molasses bark saddle mocha bear cigar fudge gravy soil mud dirt mulch log football hershey cola chewbacca moose meatball beaver truffle snickers bison
+AB 4-6 mahogany barn adobe henna chorizo pepperoni brick liver kidney jerky steak meatloaf beef brisket leather salami sausage bacon horse football
+AB 7-9 brick barn rust chili lava cayenne salsa marinara sriracha hydrant tabasco cedar barbecue pizza enchilada canyon magma
+AB 10-12 tomato ketchup ferrari elmo stoplight firetruck ladybug poppy lobster hydrant netflix lava santa cardinal mario target coke clifford devil youtube firefighter canada deadpool pokeball rudolph ironman
+AB 13-15 strawberry cherry santa valentine ruby lipstick apple rose maraschino scarlet crimson blood tulip spiderman heart twizzler koolaid jello rudolph cranberry
+AB 16-18 raspberry cranberry punch pomegranate rhubarb lipstick sangria hibiscus jam radish cosmopolitan lollipop jello koolaid slushie
+AB 19-21 magenta fuchsia beet dragonfruit sangria raspberry cosmopolitan mulberry boysenberry orchid lipstick lollipop
+AB 22-24 boysenberry mulberry plum magenta acai sangria jam turnip berry beet jelly merlot grape cabernet smoothie
+AB 25-27 plum grape wine prune fig velvet boysenberry raisin barney jelly eggplant merlot cabernet
+AB 28-30 grape eggplant amethyst barney royalty wizard grimace prince cadbury sorcery ursula thanos joker lakers vikings yahoo twitch potion wonka vampire
+CD 1-3 caramel bronze peanut gingerbread cinnamon whiskey maple acorn bourbon penny pretzel teddy toffee camel nutmeg toast cardboard lumber wood basket syrup cider scotch deer kangaroo pecan almond crust
+CD 4-6 rust terracotta copper fox gingerbread clay cinnamon squirrel autumn penny basketball flowerpot orangutan ginger harvest cider canyon tabby scarecrow
+CD 7-9 ember paprika chili persimmon flame buffalo koi sriracha pepperoni campfire mars terracotta fire bonfire magma sunset heat doritos
+CD 10-12 coral grapefruit salmon guava lobster crab papaya hibiscus sunburn tongue crawfish watermelon tuna sashimi starfish octopus airbnb patrick tomato
+CD 13-15 watermelon rose strawberry coral punch carnation lips rhubarb cupid guava gums starburst heart airbnb popsicle lollipop valentine jello
+CD 16-18 fuchsia peony barbie raspberry hibiscus dragonfruit sorbet lipstick lollipop valentine lyft starburst
+CD 19-21 orchid mulberry mauve magenta thistle boysenberry peony beet dragonfruit fuchsia smoothie lyft
+CD 22-24 plum mulberry orchid mauve grape jam acai berry jelly boysenberry smoothie potion
+CD 25-27 eggplant grape amethyst plum barney wizard velvet ursula grimace royalty prince joker lakers vikings jelly potion yahoo twitch wonka
+CD 28-30 grape indigo royalty wizard violet galaxy eggplant witchcraft cadbury prince thanos joker lakers twitch potion yahoo magic vampire
+EF 1-3 honey mustard amber marigold butterscotch cheddar turmeric curry lion gold yolk nacho honeycomb beer cheese beehive trophy medal treasure oscar coin jackpot nugget pooh pirate
+EF 4-6 tangerine apricot pumpkin cantaloupe carrot cheddar tiger garfield butternut mango clementine kumquat marmalade goldfish cheetos fanta cone traffic halloween doritos mandarin lorax tang construction sunkist reeses velveeta
+EF 7-9 terracotta persimmon yam papaya copper sunset adobe carrot tigerlily nemo salmon pumpkin apricot starfish ginger tabby clay shrimp
+EF 10-12 salmon coral shrimp grapefruit guava lox crab conch prawn sunburn papaya flamingo tuna sashimi starfish patrick ham
+EF 13-15 flamingo bubblegum guava carnation piglet rose grapefruit tongue rosebud tulip sorbet bologna lips piggy pepto kirby patrick tutu peppa eraser taffy cupcake
+EF 16-18 peony orchid carnation mauve bubblegum ballet kirby tutu sorbet piggy eraser taffy rosebud cupcake
+EF 19-21 mauve thistle orchid lilac mulberry plum acai smoothie lavender grape
+EF 22-24 amethyst lilac plum violet iris thistle lavender grape potion smoothie bruise
+EF 25-27 violet grape amethyst iris twilight royalty indigo wizard barney thanos galaxy potion twitch joker lakers eggplant
+EF 28-30 indigo midnight galaxy eggplant twilight space cosmos ink nebula violet witchcraft wizard potion vampire universe night
+GH 1-3 mustard sunflower yolk marigold gold honey taxi mango saffron simpsons bumblebee macaroni turmeric dijon cheese bee pencil mcdonalds pooh emoji caution bart homer trophy schoolbus
+GH 4-6 cheddar mango macaroni honey butterscotch honeycomb nacho gouda goldfish squash pineapple crouton apricot wheat cheese cornbread fries velveeta nugget ramen pooh noodle waffle
+GH 7-9 apricot peach cantaloupe caramel biscuit shortbread camel creamsicle nectarine squash tan pancake waffle nugget cookie cracker fries bread dough bandaid puppy cornbread
+GH 10-12 peach nectarine melon skin shrimp creamsicle sherbet sandstone nude papaya conch cantaloupe bandaid cheeks mannequin apricot shell lox
+GH 13-15 blush skin flamingo salmon piglet ham seashell shrimp rosewater ballerina nude quartz bologna piggy eraser cheeks nose baby marshmallow tutu taffy calamine cupcake peppa
+GH 16-18 mauve blush lilac rosewater magnolia ballet quartz earthworm sakura oyster seashell pigeon worm marshmallow shell nose
+GH 19-21 lilac lavender mauve thistle haze dusk pigeon elephant hippo smoke storm koala worm
+GH 22-24 lavender periwinkle dusk iris twilight haze lilac hydrangea evening storm eeyore bruise hippo
+GH 25-27 iris periwinkle twilight indigo dusk violet evening storm denim hydrangea eeyore jeans bruise
+GH 28-30 navy indigo midnight sapphire ink galaxy space cobalt neptune nighttime twilight denim jeans night uniform yankees sailor nasa police universe batman
+IJ 1-3 lemon taxi canary sunflower pikachu minion daffodil sunshine spongebob mustard bumblebee simpsons dandelion bee cheese tweety homer bart snapchat duck sponge postit emoji pencil bulldozer schoolbus yield
+IJ 4-6 banana corn butter daffodil sunshine duckling pineapple canary minion custard buttercup tweety duck chick peeps lemonade pudding emoji noodle postit sponge snapchat
+IJ 7-9 butter custard corn popcorn straw buttercup hay blonde chamomile pasta lemonade pudding spaghetti noodle eggnog mayo ramen peeps cheesecake chick banana
+IJ 10-12 sand straw hay parchment vanilla cream hummus champagne oatmeal beige khaki parmesan dune beach desert mayo eggnog rice ranch tofu mushroom cheesecake latte
+IJ 13-15 parchment khaki celery pistachio oatmeal linen honeydew burlap tahini cabbage beige ranch tofu mushroom bamboo rice pear
+IJ 16-18 mist fog sage eucalyptus frost dew seaglass cloud cabbage glacier smoke ghost silver concrete cement dime nickel foil elephant ash
+IJ 19-21 mist fog rain overcast cloud ice glacier drizzle sleet frost arctic winter steel igloo icicle snowflake elsa frozen breeze puddle silver blizzard ghost
+IJ 22-24 steel dolphin rain slate shark whale storm pewter heron winter denim seal jeans eeyore puddle blizzard thunder battleship
+IJ 25-27 denim periwinkle whale slate hydrangea storm jay dusk jeans eeyore rain thunder seal river battleship dolphin evening
+IJ 28-30 navy denim sapphire cobalt indigo ink sonic dory police stitch jeans facebook ford walmart dodgers pepsi mailbox nasa uniform yankees sailor superman
+KL 1-3 lemon highlighter canary sunshine pikachu starfruit lemonade spongebob neon dandelion sun lightning sponge snapchat postit lemonhead duck tennis
+KL 4-6 lemon starfruit lemonade canary banana highlighter pollen limoncello plantain gatorade peeps tennis lemonhead lightning sponge pepperoncini limeade
+KL 7-9 pear honeydew starfruit chartreuse cabbage bamboo wasabi tennis celery guacamole limeade grapes margarita gatorade lime sprout kiwi
+KL 10-12 pear celery pistachio honeydew cabbage matcha lettuce wasabi guacamole leek edamame artichoke sprout grapes kiwi peapod bamboo limeade margarita
+KL 13-15 sage pistachio celery lettuce matcha eucalyptus artichoke succulent aloe cabbage sprout money dollar cash bamboo pea spa
+KL 16-18 mint seafoam sage eucalyptus toothpaste aloe spearmint julep succulent seaglass menthol doublemint spa mouthwash money liberty altoids cash hospital
+KL 19-21 seafoam aqua mint seaglass turquoise toothpaste robin mouthwash tiffany menthol hospital liberty listerine pool spa bahamas scrubs lagoon elsa
+KL 22-24 aqua lagoon pool sky glacier aquamarine topaz robin turquoise bermuda caribbean surf splash cinderella breeze raindrop water elsa snorkel windex bahamas hawaii listerine waterfall twitter bubble
+KL 25-27 ocean sky cerulean sea jay marlin hydrangea azure atlantic smurf lake denim twitter skype jeans water windex cinderella wave river pepsi genie
+KL 28-30 denim cobalt sapphire ocean jay sonic dory facebook atlantic pepsi ford walmart genie superman jeans dodgers mailbox windex skype
+MN 1-3 chartreuse lime highlighter tennis slime acid toxic neon antifreeze radioactive alien booger limeade gatorade glowstick
+MN 4-6 lime chartreuse pear wasabi slime grinch toxic caterpillar radioactive mojito parakeet alien booger limeade margarita android glowstick kiwi
+MN 7-9 kiwi grinch shrek guacamole avocado pea slime caterpillar grasshopper matcha edamame lime yoda android frog xbox peapod grapes alien
+MN 10-12 kiwi frog avocado pea kermit lettuce edamame yoda gecko meadow iguana xbox spotify turtle peapod clover garden park salad
+MN 13-15 grass fern lettuce pea aloe clover kermit frog dinosaur meadow scallion parsley cactus lawn garden park turf soccer salad spotify xbox golf celtics
+MN 16-18 aloe mint spearmint jade fern clover cactus succulent dinosaur shamrock leprechaun julep eucalyptus spotify celtics peppermint whatsapp turf starbucks doublemint frog
+MN 19-21 jade mint spearmint seafoam aloe julep eucalyptus mermaid succulent menthol peppermint doublemint mouthwash listerine seaweed shamrock starbucks
+MN 22-24 teal seafoam jade turquoise lagoon mermaid tiffany mallard squirtle scrubs peacock seaweed listerine bahamas aquarium miami pool
+MN 25-27 teal lagoon turquoise aqua cerulean peacock caribbean tropics aquarium pool reef marina bahamas hawaii miami ocean snorkel scuba sulley smurf
+MN 28-30 ocean cerulean sea jay atlantic marlin azure lake smurf pacific hawaii genie scuba wave water river sulley snorkel
+OP 1-3 olive pickle swamp guacamole grasshopper relish yoda pesto martini avocado camouflage army dill algae tank jeep
+OP 4-6 pickle avocado pesto lizard turtle jungle shrek hulk iguana relish camouflage army dill algae tortoise soldier jeep
+OP 7-9 spinach basil moss crocodile jungle kale broccoli hulk ivy alligator zucchini toad asparagus shrek camouflage soldier army bush vine forest salad hedge pine tree cucumber
+OP 10-12 forest ivy broccoli spinach fern basil christmas kale pine jungle parsley holly alligator army moss emerald tree woods hedge chalkboard wreath rainforest elf bush vine cucumber zucchini
+OP 13-15 grass clover lawn ivy basil kermit fern parsley jalapeno leaf christmas golf luigi hulk emerald tree elf wreath garden turf hedge celtics park packers heineken
+OP 16-18 clover grass leaf shamrock leprechaun luigi parrot lawn ireland golf jalapeno celtics turf soccer garden heineken elf irish billiards packers whatsapp
+OP 19-21 shamrock clover jade fern leprechaun ireland dinosaur starbucks luigi scallion celtics irish heineken billiards poker seaweed
+OP 22-24 jade spearmint mermaid starbucks shamrock mallard ariel kelp seaweed poker peacock heineken irish
+OP 25-27 teal jade mermaid turquoise lagoon mallard peacock squirtle hummingbird scrubs seaweed miami scuba sulley ocean
+OP 28-30 teal lagoon peacock turquoise cerulean aquarium marina ocean reef caribbean tropics dragonfly hawaii scuba snorkel sulley bahamas miami wave

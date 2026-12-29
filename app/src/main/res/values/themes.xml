@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.ThirdHue" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#17181C</item>
+    </style>
+</resources>
