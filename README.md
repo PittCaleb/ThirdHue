@@ -4,6 +4,9 @@ Hues and Cues needs at least three players. Third Hue is an Android tablet app t
 so two people can play. You use your own copy of the board game, and Claude guesses from your cues and
 gives cues of its own.
 
+**[Download the app](https://github.com/PittCaleb/ThirdHue/releases/latest/download/ThirdHue.apk)**, then follow
+the [install steps](#install).
+
 ![Claude's turn: the cue, the board, and the running score](docs/claudes-turn.png)
 
 This is an unofficial fan project. It isn't connected to or endorsed by the makers of Hues and Cues, and
@@ -14,7 +17,25 @@ it doesn't replace the game: you need the board, the pieces and the scoring fram
 - The Hues and Cues board game
 - An Android tablet running Android 8 or later. It's built for a 10-inch Amazon Fire HD, held sideways.
 - Your own Claude API key (see below)
-- A computer with [Android Studio](https://developer.android.com/studio) to build and install the app
+
+## Install
+
+You can do this on the tablet itself. No computer needed.
+
+1. In the tablet's browser, download
+   **[ThirdHue.apk](https://github.com/PittCaleb/ThirdHue/releases/latest/download/ThirdHue.apk)**. The browser
+   may warn you about this type of file.
+2. Open the download from the browser's notification or its downloads list.
+3. The first time, Android says the browser isn't allowed to install apps. Tap **Settings**, allow it, and go
+   back. On a Fire tablet you can also find this under Settings, Security & Privacy, Apps from Unknown Sources.
+4. Tap **Install**, then **Open**.
+5. Add [your Claude API key](#your-claude-api-key).
+
+You can turn that permission off again afterwards. The app isn't in an app store, so it won't update itself:
+to update, download it again and install it over the top. Your game and key stay.
+
+Every version is on the [releases page](https://github.com/PittCaleb/ThirdHue/releases). If you'd rather not
+install a file from the internet, [build it yourself](#build-it-yourself).
 
 ## How a round works
 
@@ -46,8 +67,9 @@ app or this repository.** Everyone uses their own.
    needs some API credit. A Claude.ai subscription is separate from API billing.
 2. In the app, open **Settings**, enter the key and tap **Save**.
 
-A key is long to type on a tablet. To send it from your computer over USB, open **Settings** on the tablet,
-tap the key box, run `tools/send-key.sh`, and tap **Save**.
+A key is long to type. The easy way is to create it in the tablet's own browser, copy it there, then press and
+hold in the app's key box and tap **Paste**. If you're set up to [build the app](#build-it-yourself), you can
+send it from your computer over USB instead: tap the key box, run `tools/send-key.sh`, and tap **Save**.
 
 The key is encrypted on the tablet using the Android Keystore, left out of backups, and sent only to
 Anthropic. You can replace or remove it in **Settings**. It never becomes part of the app file.
@@ -58,7 +80,9 @@ spending limit there.
 
 Without a key, the app still opens and gives Claude's one-word cues, but that's all Claude can do.
 
-## Build and install
+## Build it yourself
+
+You need a computer with [Android Studio](https://developer.android.com/studio).
 
 1. Turn on USB debugging on the tablet and connect it. On a Fire tablet: Settings, Device Options, About
    Fire Tablet, tap the serial number seven times, then turn on USB debugging in Developer Options.
@@ -70,6 +94,9 @@ Without a key, the app still opens and gives Claude's one-word cues, but that's 
 That runs the tests, builds the app, checks that no API key has slipped in, then installs and opens it. The
 script assumes Android Studio is in the usual place on a Mac; set `JAVA_HOME` if yours is elsewhere. With
 more than one device connected, set `ANDROID_SERIAL` to choose one.
+
+A copy you build is signed with your own key, so Android won't install it over the downloaded one, or the
+other way around. Uninstall the old one first. That also removes its saved game and API key.
 
 ## How it works
 
@@ -99,4 +126,5 @@ The code is under the [MIT License](LICENSE).
 
 The board's color values come from [Rietta5/HuesAndCues](https://github.com/Rietta5/HuesAndCues), used under
 the [Apache License 2.0](licenses/Apache-2.0.txt) and converted here to hex codes. Hues and Cues, and the
-brands and characters mentioned in cues, belong to their owners.
+brands and characters mentioned in cues, belong to their owners. The libraries inside
+the app are listed in [licenses/THIRD-PARTY.txt](licenses/THIRD-PARTY.txt).
